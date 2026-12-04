@@ -1,0 +1,19 @@
+# STM32CubeIDE build & metadata artifacts
+Debug/
+Release/
+.settings/
+.cproject
+.project
+.mxproject
+
+# Proteus backup / temporary simulation files
+*.Bak
+*.DSN.bak
+*.SDF
+*.SIM
+*.TWC
+*.DBK
+
+# OS files
+Thumbs.db
+.DS_Store
